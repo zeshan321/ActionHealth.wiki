@@ -12,3 +12,8 @@ Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob
 Server IP: None
 
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/Polish.yml)
+
+### Brazilian Portuguese by @lookez
+Server IP: None
+
+Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/BrazilianPortuguese.yml)
