@@ -1,5 +1,3 @@
-# Community Translations
-
 ### Russian by [@Blacker](https://www.spigotmc.org/members/369952/)
 Server IP: mc.blackcraft.space
 
