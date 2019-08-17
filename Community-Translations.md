@@ -17,3 +17,8 @@ Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob
 Server IP: None
 
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/BrazilianPortuguese.yml)
+
+### German by @Chris_ImItReal
+Server IP: None
+
+Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/German.yml)
