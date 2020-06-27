@@ -18,12 +18,12 @@ Server IP: None
 
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/BrazilianPortuguese.yml)
 
-### German by @Chris_ImItReal | Updated by @DasPotata (spigot)
+### German by @Chris_ImItReal | Updated by @DasPotata
 Server IP: None
 
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/German.yml)
 
-### Turkish by [@ixlosh](https://www.spigotmc.org/members/ixlosh.944994/) (Spigot)
+### Turkish by [@ixlosh](https://www.spigotmc.org/members/ixlosh.944994/)
 Server IP: None
 
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/Turkish.yml)
