@@ -15,3 +15,6 @@ Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob
 
 ### Turkish by [@ixlosh](https://www.spigotmc.org/members/ixlosh.944994/)
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/Turkish.yml)
+
+### Italian by [@S4IVin](https://github.com/S4IVin)
+Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/Italian.yml)
