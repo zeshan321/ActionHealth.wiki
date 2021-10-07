@@ -18,3 +18,6 @@ Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob
 
 ### Italian by [@S4IVin](https://github.com/S4IVin)
 Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/Italian.yml)
+
+### French by [@PoulpY2K](https://github.com/PoulpY2K)
+Link to translation: [Click Here](https://github.com/zeshan321/ActionHealth/blob/master/translations/French.yml)
